@@ -1,0 +1,12 @@
+name: Ecosystem or Feature Request
+description: Request a new lockfile parser, SBOM format, or EU CRA export option
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: request
+    attributes:
+      label: What ecosystem or capability would help your team?
+      placeholder: "e.g., pnpm-lock.yaml, yarn.lock v4, Gradle lockfile, custom SPDX report"
+    validations:
+      required: true

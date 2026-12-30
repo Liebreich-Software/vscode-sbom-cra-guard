@@ -1,0 +1,20 @@
+Liebreich Software End User License Summary (VS Code & Open VSX Extension)
+Copyright (c) 2026 Liebreich Software. All rights reserved.
+
+1. Free Local Core (Perpetual, Zero-Login):
+   You may install and use the local offline scanning, CISA KEV / ENISA EUVD matching,
+   SPDX license classification, GitHub Actions retention-gap diagnostics, hover details,
+   and status bar features free of charge for personal and commercial development, with
+   zero cloud account, zero login, and zero telemetry.
+
+2. Optional Team / Org Pack (Offline Ed25519 License Key):
+   Automated CycloneDX 1.6 JSON, SARIF 2.1.0, and CWE-1236 safe CSV exports, custom
+   SPDX license banlist enforcement, and the EU CRA Art. 14 countdown board require a
+   valid offline Ed25519-signed license key (Team: up to 10 developers; Org: unlimited
+   developers within one legal entity).
+
+3. Disclaimer:
+   This extension provides deterministic technical software checks only. It is NOT
+   legal advice (§ 2 RDG) and NOT a Notified Body conformity assessment under EU
+   Regulation 2024/2847 (Cyber Resilience Act). Provided "AS IS" without warranty.
+   Full terms: https://liebreichsoftware.com/terms.html
