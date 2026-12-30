@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 — 2026-12-30 (Production Key-Pinned Release)
+
+- **Live Offline Ed25519 Key Pinning (`src/core/license.js`):** Embedded the public Liebreich Software production Ed25519 SPKI verification key (`vscodeKid: fd8daa08e0f15e47`, `jwksKid: lb-ed25519-50b16adf70182856`, verifiable at `https://liebreichsoftware.com/api/v1/pro-license/pubkey` and `/.well-known/jwks.json`) so Stripe-issued Team & Org `EdDSA` license JWTs activate 100% offline immediately with zero phone-home.
+- **Pricing Parity:** Aligned in-extension documentation with instant self-serve EUR Stripe Checkout (`€29/mo` Team, `€79/mo` Org, final prices under German `§ 19 UStG`).
+
 ## 1.0.0 — 2026-12-30 (Staged Release)
 
 - Initial pure-JS, zero-dependency, zero-login offline release targeting VS Code `^1.85.0`, Cursor, Windsurf, VSCodium, WSL & Remote-SSH.

@@ -17,13 +17,13 @@
 
 ## Install Now (1 Command — Free Forever Local Core)
 
-Download the verified `v1.0.0` `.vsix` package directly from [GitHub Releases](https://github.com/Liebreich-Software/vscode-sbom-cra-guard/releases/tag/v1.0.0) (works in **VS Code, Cursor, Windsurf, VSCodium, WSL & Remote-SSH**):
+Download the verified `v1.0.1` `.vsix` package directly from [GitHub Releases](https://github.com/Liebreich-Software/vscode-sbom-cra-guard/releases/tag/v1.0.1) (works in **VS Code, Cursor, Windsurf, VSCodium, WSL & Remote-SSH**):
 
 ```bash
-curl -fsSLO https://github.com/Liebreich-Software/vscode-sbom-cra-guard/releases/download/v1.0.0/liebreich-sbom-cra-guard-1.0.0.vsix
-curl -fsSLO https://github.com/Liebreich-Software/vscode-sbom-cra-guard/releases/download/v1.0.0/SHA256SUMS.txt
+curl -fsSLO https://github.com/Liebreich-Software/vscode-sbom-cra-guard/releases/download/v1.0.1/liebreich-sbom-cra-guard-1.0.1.vsix
+curl -fsSLO https://github.com/Liebreich-Software/vscode-sbom-cra-guard/releases/download/v1.0.1/SHA256SUMS.txt
 sha256sum -c SHA256SUMS.txt
-code --install-extension liebreich-sbom-cra-guard-1.0.0.vsix
+code --install-extension liebreich-sbom-cra-guard-1.0.1.vsix
 ```
 
 *(Replace `code` with `cursor`, `windsurf`, or `codium` for your editor. Zero login, zero telemetry.)*
@@ -69,14 +69,14 @@ Benchmarked at **`< 200 ms`** (`36–89 ms` on 2,500-package `package-lock.json`
 
 ## Pricing (Free Forever Solo · Optional Offline B2B Compliance Pack)
 
-Billing via **Paddle (Merchant of Record)** with global VAT / EU B2B invoices. Paid features unlock via an **offline Ed25519-signed JWT license key** verified locally — **still zero cloud account, zero phone-home**.
+Instant self-serve checkout via **Stripe** at [liebreichsoftware.com/apps/sbom-cra-guard/#pricing](https://liebreichsoftware.com/apps/sbom-cra-guard/#pricing) (final EUR prices under German `§ 19 UStG`, no VAT charged, cancel anytime). Paid features unlock immediately in `v1.0.1` via an **offline Ed25519-signed `EdDSA` JWT license key** verified locally against the pinned Liebreich Software public key (`vscodeKid: fd8daa08e0f15e47`, published at `/api/v1/pro-license/pubkey`) — **still zero cloud account, zero phone-home**.
 
 | Tier | Price | Included |
 |---|---|---|
-| **Free Local Core** | **`$0` forever** | Full offline 7-lockfile scanner, 1,874 KEV / 585 EUVD badges, SPDX class counts, workflow 90d-vs-10yr warnings, hover details, TreeView, status bar |
-| **Team (Offline Ed25519 Key)** | **`$29 / mo`** *(up to 10 devs)* | CycloneDX 1.6 JSON, SARIF 2.1.0, CWE-1236 formula-safe CSV + SHA-256 receipts, custom SPDX banlist (`AGPL-3.0`, `GPL-3.0`, `SSPL-1.0`), EU CRA Art. 14 countdown board |
-| **Org (Offline Ed25519 Key)** | **`$79 / mo`** *(unlimited devs)* | Everything in Team for one legal entity |
-| **CRA-Vault GitHub App** *(optional companion)* | **`$149 / $249 / $499 / mo`** | Org-wide **10-year immutable WORM Annex VII vault** closing GitHub's 90d/400d purge gap + Ed25519 Audit ZIPs ([liebreichsoftware.com/apps/cra-vault-github/](https://liebreichsoftware.com/apps/cra-vault-github/)) |
+| **Free Local Core** | **`€0` forever** | Full offline 7-lockfile scanner, 1,874 KEV / 585 EUVD badges, SPDX class counts, workflow 90d-vs-10yr warnings, hover details, TreeView, status bar |
+| **Team (Offline Ed25519 Key)** | **`€29 / mo`** *(up to 10 devs, final § 19 UStG)* | CycloneDX 1.6 JSON, SARIF 2.1.0, CWE-1236 formula-safe CSV + SHA-256 receipts, custom SPDX banlist (`AGPL-3.0`, `GPL-3.0`, `SSPL-1.0`), EU CRA Art. 14 countdown board |
+| **Org (Offline Ed25519 Key)** | **`€79 / mo`** *(unlimited devs, final § 19 UStG)* | Everything in Team for one legal entity |
+| **CRA-Vault GitHub App** *(optional companion)* | **See [CRA-Vault](https://liebreichsoftware.com/apps/cra-vault-github/)** | Org-wide **10-year immutable WORM Annex VII vault** closing GitHub's 90d/400d purge gap + Ed25519 Audit ZIPs |
 
 ---
 
