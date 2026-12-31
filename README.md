@@ -1,4 +1,4 @@
-# Liebreich Offline SBOM, CRA & KEV Guard (VS Code / Cursor / Windsurf / Open VSX)
+# Liebreich Offline SBOM, CRA & KEV Guard (VS Code / Cursor / Windsurf / VSCodium `.vsix`)
 
 <p align="center">
   <img src="marketplace/icon-256x256.png" alt="Liebreich Offline SBOM, CRA & KEV Guard" width="96" />
@@ -7,7 +7,7 @@
 **Zero login. Zero cloud. Zero native binaries. `< 200 ms` local lockfile security & EU Cyber Resilience Act (CRA) compliance directly inside VS Code, Cursor, Windsurf, VSCodium, WSL & Remote-SSH.**
 
 - **Product Page & Architecture:** https://liebreichsoftware.com/apps/sbom-cra-guard/
-- **Companion GitHub Action (`0` Egress CI Gate):** [Liebreich-Software/cra-vault-action](https://github.com/Liebreich-Software/cra-vault-action)
+- **Companion GitHub Action (`0` Egress CI Gate):** [Liebreich-Software/cra-sbom-guard-action](https://github.com/Liebreich-Software/cra-sbom-guard-action) *(canonical #1)*
 - **Companion 10-Year Annex VII WORM GitHub App (`CRA-Vault`):** https://liebreichsoftware.com/apps/cra-vault-github/ · https://liebreichsoftware.com/cra-vault/
 - **Free Online CRA-Vault Tool:** https://liebreichsoftware.com/tools/cra-vault/
 
